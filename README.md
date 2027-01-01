@@ -18,7 +18,7 @@ PyQuest's globally unique numbering strategy is designed to help other 'Pythonee
 🛫[Pythoneering for Classic Graphicals](https://www.manning.com/livevideo/cartesian-planes-and-plotting) for students, engineers, and polymaths too
 
 ## zGroup
-Created in May of 2020, 🛫I'll also be sharing much, much more Pythoneerng at the [TotalPythoneering Community](https://www.youtube.com/channel/UCuRivq7IOdwC38R1agNuhVw/community). 🫡
+🛫I'll also be sharing much, much more Pythoneerng at the [TotalPythoneering Community](https://www.youtube.com/channel/UCuRivq7IOdwC38R1agNuhVw/community). 🫡
 
 ## zVideos
 If you are new to Python - and a self-teacher - then [Python for DevOps](https://www.manning.com/livevideo/python-for-devops) will show you how to use Python's **help system** to jump-start your very own DevOps missions.
