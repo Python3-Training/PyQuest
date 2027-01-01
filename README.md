@@ -3,13 +3,13 @@
 
 [PyQuest](https://youtube.com/shorts/8dPNWR-4CUM?si=lQEM7ZdgQusdnWnR) is my strategy to manage an ever growing set of questions & answers on the Python programming language. PyQuest is also about sharing printable cards, videos, online training, our solutions, an educational card game ... and more.
 
-| Came Cards | Q & A | By Design |
+| 🛫[PyQuest Came Cards](https://www.amazon.com/dp/B0BZF8VHDJ)🛫 | 🛫[PyQuest Q & A](https://www.amazon.com/dp/B0BH97W78F)🛫 | 🛫[Python by Design](https://www.amazon.com/dp/B08HGLNJDS)🛫 |
 | :---: | :---: | :---: |
 | ![game](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PyQuestGameCardsBookCoverFront27.png) | ![set](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PyQuestQnABookCoverFront27.png) | ![match](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PythonByDesignBookCover27.png) |
 
 PyQuest's globally unique numbering strategy is designed to help other 'Pythoneers find YOUR clever solutions across the ['Pythoneering planet](https://www.manning.com/authors/randall-nagy) as well.
 
-🎓 If you're hungry for more even MORE Pythoneering concepts:
+🎓 If you're hungry for ever MORE Pythoneering concepts then we've much video for you to enjoy as well:
 
 🛫[For beginners](https://www.manning.com/livevideo/functional-python-for-beginners)
 
