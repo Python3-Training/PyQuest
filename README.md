@@ -1,7 +1,12 @@
 # PyQuest !
 **Nagy's Question &amp; Answer Collection for Python**
 
-[PyQuest](https://youtube.com/shorts/8dPNWR-4CUM?si=lQEM7ZdgQusdnWnR) is my strategy to manage an ever growing set of questions & answers on the Python programming language. PyQuest's globally unique numbering strategy is designed to help other 'Pythoneers find YOUR clever solutions across the ['Pythoneering planet](https://link.springer.com/video/10.1007/978-1-4842-9454-3) as well.
+[PyQuest](https://youtube.com/shorts/8dPNWR-4CUM?si=lQEM7ZdgQusdnWnR) is my strategy to manage an ever growing set of questions & answers on the Python programming language. PyQuest's globally unique numbering strategy is designed to help other 'Pythoneers find YOUR clever solutions across the ['Pythoneering planet](https://www.manning.com/authors/randall-nagy) as well.
+
+| Came Cards | Q & A | By Design |
+| :---: | :---: | :---: |
+| ![game](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PyQuestGameCardsBookCoverFront27.png) | ![set](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PyQuestQnABookCoverFront27.png) | ![match](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PythonByDesignBookCover27.png) |
+
 
 🎓 If you're hungry for more, then we're crafting even MORE card-realted interview and review questions on the [TotalPythoneering Community](https://www.youtube.com/channel/UCuRivq7IOdwC38R1agNuhVw/community). 🫡
 
