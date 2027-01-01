@@ -1,28 +1,27 @@
 # PyQuest !
 **Nagy's Question &amp; Answer Collection for Python**
 
-[PyQuest](https://youtube.com/shorts/8dPNWR-4CUM?si=lQEM7ZdgQusdnWnR) is my strategy to manage an ever growing set of questions & answers on the Python programming language. PyQuest's globally unique numbering strategy is designed to help other 'Pythoneers find YOUR clever solutions across the ['Pythoneering planet](https://www.manning.com/authors/randall-nagy) as well.
+[PyQuest](https://youtube.com/shorts/8dPNWR-4CUM?si=lQEM7ZdgQusdnWnR) is my strategy to manage an ever growing set of questions & answers on the Python programming language. PyQuest is also about sharing printable cards, videos, online training, our solutions, an educational card game ... and more.
 
 | Came Cards | Q & A | By Design |
 | :---: | :---: | :---: |
 | ![game](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PyQuestGameCardsBookCoverFront27.png) | ![set](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PyQuestQnABookCoverFront27.png) | ![match](https://github.com/Python3-Training/PyQuest/blob/main/_graphics/PythonByDesignBookCover27.png) |
 
+PyQuest's globally unique numbering strategy is designed to help other 'Pythoneers find YOUR clever solutions across the ['Pythoneering planet](https://www.manning.com/authors/randall-nagy) as well.
 
-🎓 If you're hungry for more, then we're crafting even MORE card-realted interview and review questions on the [TotalPythoneering Community](https://www.youtube.com/channel/UCuRivq7IOdwC38R1agNuhVw/community). 🫡
+🎓 If you're hungry for more even MORE Pythoneering concepts:
 
-PyQuest is also about sharing printable cards, videos, online training, our solutions, as well as an educational card game.
+🛫[For beginners](https://www.manning.com/livevideo/functional-python-for-beginners)
 
-![Pyquest Logo](PyQuest_Logo.png)
+🛫[Beyond the Basics](https://www.manning.com/livevideo/beyond-the-python-basics)
 
-*Created beforehand yet shared on the 'Hub on July 9, 2020, PyQuest **was** originally part of my **[DatMan](https://github.com/Python3-Training/DatMan/blob/master/LICENSE)** Project.*
-
-*Everything related to the question and answer database application is now here!*
+🛫[For Classic Graphicals](https://www.manning.com/livevideo/cartesian-planes-and-plotting)
 
 ## zGroup
-Created in May of 2020.
+Created in May of 2020, 🛫I'll also be sharing much, much more Pythoneerng at the [TotalPythoneering Community](https://www.youtube.com/channel/UCuRivq7IOdwC38R1agNuhVw/community). 🫡
 
 ## zVideos
-If you are new to Python - and a self-teacher - then [The PyQuest Primer](https://www.udemy.com/course/python-1000-the-python-primer/?referralCode=A22C48BD99DBF167A3DE) will show you how to use Python's **help system** to jump-start your very own DIY lessons.
+If you are new to Python - and a self-teacher - then [Python for DevOps](https://www.manning.com/livevideo/python-for-devops) will show you how to use Python's **help system** to jump-start your very own DevOps missions.
 
 [These videos](https://www.youtube.com/@TotalPythoneering) take weeks to create - We could use your [financial support](https://ko-fi.com/randallnagy)?
 
@@ -43,6 +42,10 @@ Next, be sure to enjoy our huge collection of [PyQuest Project Cards](https://gi
 You may have also watched a video or seen an indepentant concept demonstrated? If so, then [PyQuest Bonus Cards](https://github.com/Python3-Training/PyQuest/tree/main/CardGame/QuestBonus) might be what you're looking for ...
 
 ## zSupport?
+*Created beforehand yet shared on the 'Hub on July 9, 2020, PyQuest **was** originally part of my **[DatMan](https://github.com/Python3-Training/DatMan/blob/master/LICENSE)** Project.*
+
+*Everything related to the question and answer database application is now here!*
+
 If you want to support the 'Pythoneering efforts I seek no donations. Instead, simply feel free to purchase one of [my educational](https://soft9000.com/) or [printed](https://us.amazon.com/stores/Randall-Nagy/author/B08ZJLH1VN/allbooks) productions?
 
 Happy 'Pythoneering!
