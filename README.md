@@ -21,9 +21,6 @@ If you are new to Python - and a self-teacher - then [The PyQuest Primer](https:
 
 [These videos](https://www.youtube.com/@TotalPythoneering) take weeks to create - We could use your [financial support](https://ko-fi.com/randallnagy)?
 
-## zBooks
-Here are [the Amazon books](https://www.amazon.com/Randall-Nagy/e/B08ZJLH1VN/ref=aufs_dp_fta_dsk).
-
 ### PyQuest Books
 Updated to 100 Q&A case studies the latest edition of **Python Interview Questions & Concepts** combines the content of **PyQuest Beginner**, **PyQuest Advanced**, 35 additional **PyQuest Intermediate** concepts as well as 5 more PyQuest Beginner questions, answers, and code demonstrations. The updated set of PyQuest cards are part of the companion PyQuest card deck, game, and flashcard book.
 
@@ -41,7 +38,7 @@ Next, be sure to enjoy our huge collection of [PyQuest Project Cards](https://gi
 You may have also watched a video or seen an indepentant concept demonstrated? If so, then [PyQuest Bonus Cards](https://github.com/Python3-Training/PyQuest/tree/main/CardGame/QuestBonus) might be what you're looking for ...
 
 ## zSupport?
-If you want to support the effort, I seek no donations. Instead, simply feel free to purchase one of [my educational](https://www.udemy.com/user/randallnagy2/) or [printed](https://www.amazon.com/Randall-Nagy/e/B08ZJLH1VN?ref=sr_ntt_srch_lnk_1&qid=1660050704&sr=8-1) productions?
+If you want to support the 'Pythoneering efforts I seek no donations. Instead, simply feel free to purchase one of [my educational](https://soft9000.com/) or [printed](https://us.amazon.com/stores/Randall-Nagy/author/B08ZJLH1VN/allbooks) productions?
 
 Happy 'Pythoneering!
 
