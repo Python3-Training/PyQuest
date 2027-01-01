@@ -11,11 +11,11 @@ PyQuest's globally unique numbering strategy is designed to help other 'Pythonee
 
 🎓 If you're hungry for ever MORE Pythoneering concepts then we've much video for you to enjoy as well:
 
-🛫[For beginners](https://www.manning.com/livevideo/functional-python-for-beginners)
+🛫[Python for Beginners](https://www.manning.com/livevideo/functional-python-for-beginners) for "Functional Pythoneers"
 
-🛫[Beyond the Basics](https://www.manning.com/livevideo/beyond-the-python-basics)
+🛫[Beyond the Basics](https://www.manning.com/livevideo/beyond-the-python-basics) for "Python with Classes"
 
-🛫[For Classic Graphicals](https://www.manning.com/livevideo/cartesian-planes-and-plotting)
+🛫[Pythoneering for Classic Graphicals](https://www.manning.com/livevideo/cartesian-planes-and-plotting) for students, engineers, and polymaths too
 
 ## zGroup
 Created in May of 2020, 🛫I'll also be sharing much, much more Pythoneerng at the [TotalPythoneering Community](https://www.youtube.com/channel/UCuRivq7IOdwC38R1agNuhVw/community). 🫡
